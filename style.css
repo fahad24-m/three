@@ -1,0 +1,236 @@
+ *{
+    margin: 0;
+    padding: 0;
+}
+.header1{
+    background-color: black;
+    width: 100%;
+    height: 10vh;
+    display: flex;
+   
+    
+}
+
+.header1 h1{
+    font-size: 1.8em;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 300;
+    margin-top: 30px;
+    margin-left: 20px;
+    
+
+}
+.header1 img{
+    width: 100px;
+    height: 100px;
+    margin-left: 50x;
+
+}
+.header1 ul{
+    margin-left: 200px;
+    margin-top: 31px;
+    list-style: none; 
+    color: white;
+    font-size: 2em;
+    font-weight: 300;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    display: flex;
+    gap: 30px;
+ 
+   
+} 
+#login{
+    padding: 10px 50px;
+    background-color:blue;
+    color: white;
+    border-radius: 9px;
+    border: none;
+    margin-left: 130px;
+    margin-top: 30px;
+font-size: 1.5em;
+font-weight: 200; 
+}
+#signin{
+    padding: 10px 50px;
+    background-color:gray;
+    color: white;
+    border-radius: 9px;
+    border: 0.2px;
+    margin-left: 30px;
+    margin-top: 30px;
+font-size: 1.5em;
+font-weight: 200; 
+
+}
+ /* hero section */
+.header2{
+    background-image: url(kaptured-by-kasia-7Ss09bTO5Zo-unsplash.jpg);
+    width: 100%;
+    height: 100vh;
+}
+.header2 h1{
+    color: white;
+  text-align: center;
+    font-size: 4em;
+    font-weight: 200;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 100px;
+} 
+.header2 p{
+    color: white;
+    text-align: center;
+    font-size: 1.0E,;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-bottom: 150px;
+}
+.button{
+    text-align: center;
+    
+
+}
+#button1{
+    border-radius: 20px;
+    padding: 8px 50px;
+    background-color: blue;
+    color: white;
+    border-radius: none;
+    font-size: 1.3em;
+    border: none;
+}
+#button2{
+     border-radius: 20px;
+    padding: 8px 50px;
+    background-color: gray;
+    color: white;
+    border-radius: none;
+    font-size: 1.3em;
+    border: none;
+    margin-left: 30px;
+}
+ /* section three */
+ .ourservices{
+   background-color:#F4F4F0 ;
+    width: 100%;
+    height: 100vh;
+    
+ }
+ .ourservices h1{
+    padding-top: 50px;
+    font-size: 3.0em;
+     font-weight: 100; 
+     font-family:cursive;
+     text-align: center;
+     color:#204E51;
+}
+.ourservices p{
+    padding-top: 20px;
+    font-size: 1.5em;
+    color:#204E51 ;
+    text-align: center;
+    
+}
+
+
+/* section four */
+
+.grid{
+grid-template-columns: auto auto auto auto;
+justify-content: center;
+gap: 150px;
+margin-top: 200px;
+display: flex;
+}
+
+.gridboxes{
+    background-color:#20263E;
+    text-align: center;
+    justify-content: center;
+    display: flex;
+    width: 300px;
+    height: 300px;
+    flex-direction: column;
+    border: none;
+}
+.gridboxes i{
+    font-size: 90px;
+    margin-left: 90px;
+    padding-top: 200px;
+    color: white;
+}
+.gridboxes h2{
+    color: white;
+    text-align: center;
+    margin-bottom: 200px;
+    
+} 
+/* footer */
+.footer{
+    background-color: #20263E;
+    width: 100%;
+    height: 40vh;
+}
+.footer h1{
+    color: white;
+    padding-top: 100px;
+    margin-left: 150px;
+    font-size: 3em;
+
+}
+.footer p{
+    color: white;
+    padding-top: 30px;
+    font-size: 1.2em;
+    margin-left: 150px ;
+}
+.icons{
+    color: white;
+    font-size: 2em;
+    margin-left: 155px;
+    padding-top: 20px;
+}
+
+
+
+/* mobile  */
+@nedia
+(min-width: 400px) and (max-width: 600px){
+    .header1 ul{
+        display: none
+    }
+}
+
+.header1{
+    padding-bottom: 100px;
+}
+
+.header1 img{
+    margin-top: 20px;
+}
+  
+.header2 h1{
+    font-size: 2em;
+}
+
+.header2 p{
+    margin-top: 20px;
+}
+
+
+.header2 button{
+    margin-bottom: 30px;
+    font-size: 1.5em;
+}
+
+.ourservices h1{
+    font-size: 2em;
+}
+
+.ourservices p{
+    font-size:1.3em;
+}
+
+
+.gridboxes{
+    
+}
